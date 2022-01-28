@@ -1,0 +1,8 @@
+* [HOME](https://github.com/LynnViki/sideber/wiki)
+
+## Communication
+
+* [FAQ](https://github.com/LynnViki/Test_Hello/wiki/FAQ)
+* [Ask a question](http://stackoverflow.com/search?q=Test_Hello)
+* [Submit an issue](https://github.com/LynnViki/Test_Hello/issues/new)
+* [Open a pull request](https://github.com/LynnViki/Test_Hello/compare)
